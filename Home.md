@@ -36,7 +36,7 @@ There are various tools and techniques available to you for the identification a
 
 ## **Common challenges involved with identifying and verifying JTAG headers**
 
-Although identifying and verifying JTAG headers may seem straightforward, there can be challenges along the way. One such challenge is an **absence of documentation** or **circuit diagrams** making it hard to pinpoint the exact location and pinout of a JTAG header; therefore, visual inspection and experimentation may become necessary in such instances. Furthermore, devices may implement security mechanisms, such as **disabling JTAG interfaces** or **using non-standard pinouts**, ****to prevent **unauthorised access**; in such instances specialized techniques like reverse engineering may be necessary as well as tools capable of bypassing such measures.
+Although identifying and verifying JTAG headers may seem straightforward, there can be challenges along the way. One such challenge is an **absence of documentation** or **circuit diagrams** making it hard to pinpoint the exact location and pinout of a JTAG header; therefore, visual inspection and experimentation may become necessary in such instances. Furthermore, devices may implement security mechanisms, such as **disabling JTAG interfaces** or **using non-standard pinouts**,to **prevent unauthorised access**; in such instances specialized techniques like reverse engineering may be necessary as well as tools capable of bypassing such measures.
 
 ## **Using the "screen" Command for JTAG Analysis**
 
